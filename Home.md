@@ -12,7 +12,7 @@ Bash with classes
 
  - Constructors and destructors
 
- - Objects: Instantation and Usage
+ - Objects: Instantiation and Usage
 
  - Polymorphism and Inheritance
 
